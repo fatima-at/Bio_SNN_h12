@@ -1,0 +1,110 @@
+{
+  "best_survival": 0.3875000000000001,
+  "learning_rule": "frozen",
+  "model": "res_replica",
+  "history": [
+    {
+      "round": -1,
+      "loss": 0.11094359064549576,
+      "survival": 0.09716666666666667
+    },
+    {
+      "round": 0,
+      "rollout_survival": 0.09425,
+      "loss": 0.1365650126119486,
+      "eval_survival": 0.1503333333333333,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 1,
+      "rollout_survival": 0.16375,
+      "loss": 0.1675790729055766,
+      "eval_survival": 0.18916666666666662,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 2,
+      "rollout_survival": 0.18474999999999997,
+      "loss": 0.18843689950132958,
+      "eval_survival": 0.18433333333333332,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 3,
+      "rollout_survival": 0.201625,
+      "loss": 0.20704878019983905,
+      "eval_survival": 0.19200000000000003,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 4,
+      "rollout_survival": 0.176,
+      "loss": 0.2133635928292847,
+      "eval_survival": 0.19183333333333333,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 5,
+      "rollout_survival": 0.20550000000000002,
+      "loss": 0.22337644027616155,
+      "eval_survival": 0.19799999999999998,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 6,
+      "rollout_survival": 0.19824999999999998,
+      "loss": 0.2279861217845582,
+      "eval_survival": 0.22316666666666665,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 7,
+      "rollout_survival": 0.20525000000000002,
+      "loss": 0.2379007768897809,
+      "eval_survival": 0.23416666666666666,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 8,
+      "rollout_survival": 0.245375,
+      "loss": 0.24885456177787046,
+      "eval_survival": 0.215,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 9,
+      "rollout_survival": 0.249125,
+      "loss": 0.2622334641130929,
+      "eval_survival": 0.2605,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 10,
+      "rollout_survival": 0.245375,
+      "loss": 0.2685968576857754,
+      "eval_survival": 0.2985,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 11,
+      "rollout_survival": 0.266625,
+      "loss": 0.27763648938380847,
+      "eval_survival": 0.25299999999999995,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 12,
+      "rollout_survival": 0.295875,
+      "loss": 0.2862751463878772,
+      "eval_survival": 0.29683333333333334,
+      "spike_rate": 0.01638
+    },
+    {
+      "round": 13,
+      "rollout_survival": 0.3005,
+      "loss": 0.2960838824093938,
+      "eval_survival": 0.3875000000000001,
+      "spike_rate": 0.01638
+    }
+  ]
+}

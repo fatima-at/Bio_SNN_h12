@@ -1,0 +1,53 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Trained model artifacts / training outputs (regenerate by training)
+snn/artifacts/
+*.pt
+*.pth
+*.joblib
+*.npz
+
+# Recorded datasets (regenerate with record_expert_dataset.py)
+dataset/*.h5
+*.h5
+*.hdf5
+
+
+slurm/
+logs/
+*.out
+*.err
+*.log
+
+output/
+**/output/
+build/
+*.so
+*.o
+*.obj
+main
+main.exe
+
+
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+.env
+*.local
+
+!results/**/*.pt
+!results/**/*.log
