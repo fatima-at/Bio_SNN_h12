@@ -136,7 +136,25 @@ Commanded-vs-achieved velocity (the tracking diagnostic):
 ```bash
 python velocity_diag.py --models results/eprop/model.pt
 ```
+## License
+
+This project is licensed under the BSD 3-Clause License - see the [LICENSE](LICENSE) file for details.
 
 ## Contributors
 - Fatima Atwi - Developer
 - Olivier Stasse - Supervisor
+
+## Citation
+To cite this work in a publication:
+
+```text
+@inproceedings{atwi2026controlling,
+  title     = {{Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network}},
+  author    = {Atwi, Fatima and Roux, Constant and Bergaud, Christian and Stasse, Olivier},
+  booktitle = {2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids)},
+  address   = {San Francisco, CA, USA},
+  year      = {2026},
+  month     = dec,
+  url       = {https://hal.science/hal-05860566}
+}
+```
