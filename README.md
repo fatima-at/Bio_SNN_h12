@@ -16,12 +16,13 @@ failure.
 
 ## Results
 
-| Scheme | n | BC loss | Survival [%] | Rate [Hz] |
+| Scheme | BC loss | Survival [%] | $e_v$ [m/s] | Rate [Hz] |
 |---|---|---|---|---|
-| fixed reservoir | 3 | 0.112 ± 0.002 | 43.7 ± 4.4 | 8.1 |
-| BPTT (reference) | 2 | 0.065 ± 0.001 | 99.7 ± 0.4 | 11.4 |
-| **e-prop** | 3 | **0.063 ± 0.002** | **100.0 ± 0.0** | 18.7 |
-| 3-factor STDP | 1 | 0.826 ± 0.000 | 6.1 ± 2.3 | 626.0 |
+| CaT expert | — | 100.0 | 0.09 | — |
+| fixed reservoir | 0.112 ± 0.002 | 43.7 ± 4.4 | 1.27 | 10.8 |
+| BPTT | 0.065 ± 0.001 | 98.0 ± 3.0 | 0.73 | 10.9 |
+| **e-prop** | **0.063 ± 0.002** | **100.0 ± 0.0** | **0.71** | 10.0 |
+| 3-factor STDP | 0.724 ± 0.148 | 11.2 ± 1.8 | — | 158.1 |
 
 Survival is the fraction of a 10 s episode completed before a fall, averaged over evaluation
 episodes with random commands; ± is across seeds. 
